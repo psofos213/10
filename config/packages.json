@@ -1,0 +1,8 @@
+{
+    "_comment": "Product catalog: package name -> price in EUR. Not secret, safe to commit. Edit freely or manage via /add_package, /remove_package admin commands.",
+    "ultras side": 5.0,
+    "original veterans": 4.0,
+    "ultra rare stickers": 7.0,
+    "athens south pack": 4.5,
+    "100 stickers": 14.0
+}
